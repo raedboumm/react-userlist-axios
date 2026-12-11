@@ -1,0 +1,89 @@
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.user-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(30, 41, 59, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(30, 41, 59, 0.14);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-card h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.username {
+  margin: 4px 0 16px;
+  color: #6366f1;
+  font-size: 14px;
+}
+
+.details {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  font-size: 14px;
+  color: #334155;
+}
+
+.details li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid #f1f5f9;
+  word-break: break-word;
+}
+
+.details span {
+  color: #94a3b8;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.details a {
+  color: #334155;
+  text-decoration: none;
+  text-align: right;
+}
+
+.details a:hover {
+  color: #ec4899;
+}
+
+.status {
+  text-align: center;
+  font-size: 18px;
+  color: #475569;
+}
+
+.status.error {
+  color: #dc2626;
+}
